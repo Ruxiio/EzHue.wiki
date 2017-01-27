@@ -1,1 +1,1 @@
-# ### Welcome to the EzHue wiki!
+# Welcome to the EzHue wiki!
