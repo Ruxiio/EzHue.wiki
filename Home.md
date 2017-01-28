@@ -14,8 +14,12 @@ To do this we first need to instantiate the API into our **javascript** project.
     var hueApi = new EzHue();
 
 Next, we need to get connected to the bridge by running the `createBridge` function.
-This function requires three callback functions to work correctly. This is because the bridge requires the user to press the link button on the bridge to acquire a username. So we will use the first callback function to alert the user that they need to press the link button to proceed. The second callback function is ran if the user failed to press the link button in time. The last callback function is ran if the bridge has successfully been created and is passed the bridge data for quick access.
-*TIP - The API waits 10 seconds before checking if the link button has been pressed*
+This function requires three callback functions to work correctly. This is because the bridge requires the user to press the link button on the bridge to acquire a username.
++ The first callback function is to alert the user that they need to press the link button to proceed. 
++ The second callback function is ran if the user failed to press the link button in time. 
++ The last callback function is ran if the bridge has successfully been created and is passed the bridge data for quick access.  
+
+*TIP - The API waits 10 seconds before checking if the link button has been pressed*  
 
     //Finds and gains access to bridge
     hueApi.createBridge(function(){
