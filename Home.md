@@ -23,9 +23,12 @@ This function requires three callback functions to work correctly. This is becau
 
     //Finds and gains access to bridge
     hueApi.createBridge(function(){
+        //The alert callback
         console.log("Press the link button on the bridge within 10 seconds!");
     }, function(){
+        //The failure callback
         console.log("Link button was not pressed within 10 seconds, please try again");
     }, function(res){
+        //The success callback
         console.log("Bridge created successfully! Bridge IP : " + res.ip);
     });
