@@ -1,4 +1,4 @@
-# Welcome to the EzHue wiki!
+# Getting the API up and running
 ---
 To start with the EzHue API, you will want to download the **latest version** of the API and add it to your project.
 
