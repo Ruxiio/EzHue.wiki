@@ -25,5 +25,3 @@ This function requires three callback functions to work correctly. This is becau
     }, function(res){
         console.log("Bridge created successfully! Bridge IP : " + res.ip);
     });
-
-If the
